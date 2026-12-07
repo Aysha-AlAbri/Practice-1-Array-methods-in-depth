@@ -22,3 +22,4 @@ console.log(joinNames);
 const joinPrices = products.map((product) => product.price).join(" + ");
 console.log(joinPrices);
 
+

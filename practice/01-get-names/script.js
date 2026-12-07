@@ -14,3 +14,6 @@ const products = [
 ];
 
 // your code
+const names = products.map((product) => product.name);
+console.log(names);
+

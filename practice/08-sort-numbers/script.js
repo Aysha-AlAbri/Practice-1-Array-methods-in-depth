@@ -18,5 +18,6 @@ const biggestFirst = scores.slice().sort((a, b) => b - a);
 
 console.log(smallestFirst);
 console.log(biggestFirst);
-console.log(scores);
+console.log(scores); 
+
 

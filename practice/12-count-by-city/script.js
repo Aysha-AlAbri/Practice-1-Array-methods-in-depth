@@ -27,3 +27,4 @@ const countByCity = users.reduce((counts, user) => {
 
 console.log(countByCity);
 
+

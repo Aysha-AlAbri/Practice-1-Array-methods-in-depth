@@ -15,3 +15,9 @@ const cart = [
 ];
 
 // your code
+const cartTotal = cart
+  .filter((item) => item.inStock)
+  .reduce((total, item) => total + item.price * item.quantity, 0);
+
+console.log(cartTotal);
+
